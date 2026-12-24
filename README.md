@@ -22,7 +22,7 @@ Then open http://127.0.0.1:4000/.
 - `stylesheet.css` starts with the reference stylesheet and its publication controls. The final section adds personal content styling and responsive fixes.
 - `script.js` adapts the reference project cloud and handles publication filters, author-list expansion, news pagination, active section navigation, and back-to-top behavior.
 - `images/` contains the portrait, actual publication previews, repository graphics, talk cover, and original template assets.
-- `files/Resume_SHI_Rui.pdf` is the current public resume. `files/CV_SHI_Rui.pdf` contains the same version to keep the previous download URL current.
+- The homepage links directly to `files/CV_SHI_Rui.pdf`. When updating the CV, copy it to `files/Resume_SHI_Rui.pdf` so older download links serve the same version.
 - `files/Modern-Agent-Self-Evolving.pdf` contains the invited-talk slides. Existing personal PDF URLs remain available.
 
 News is written newest first. JavaScript groups entries into scrollable pages of three, with Previous/Next controls, a page indicator, and keyboard navigation. The viewport height follows the tallest page so text stays readable on narrow screens. The last page contains any remaining entries. All news remains readable when JavaScript is unavailable.
