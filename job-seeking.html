@@ -19,9 +19,20 @@
 <nav aria-label="Main">
 <a href="index.html">Research</a>
 <a href="travel.html">Travel</a>
+<a href="skills.html">Skills</a>
 <a href="job-seeking.html" aria-current="page">Job Seeking</a>
 </nav>
 </header>
+<nav class="section-drip-nav" aria-label="CV sections">
+  <a href="#education"><span>Education</span></a>
+  <a href="#work"><span>Work</span></a>
+  <a href="#research"><span>Research</span></a>
+  <a href="#publications"><span>Publications</span></a>
+  <a href="#skills"><span>Skills</span></a>
+  <a href="#awards"><span>Awards</span></a>
+  <a href="#service"><span>Service</span></a>
+  <a href="#talks"><span>Talks</span></a>
+</nav>
 <main id="main" class="cv-layout">
   <header class="cv-intro">
     <div class="cv-title">
@@ -49,20 +60,9 @@
         Private
       </div>
       <h2 id="prep-heading">Interview Prep</h2>
-      <p>My interview notes and coding practice tracker.</p>
+      <p>My interview records, practice questions and coding tracker.</p>
       <a class="prep-login" href="https://rui-interview-atlas-2027.mengjiel98.chatgpt.site/" rel="noreferrer" target="_top">Continue with ChatGPT</a>
     </section>
-    <nav class="cv-contents" aria-label="CV sections">
-      <h2>On this page</h2>
-      <a href="#education">Education</a>
-      <a href="#work">Work Experience</a>
-      <a href="#research">Research Experience</a>
-      <a href="#publications">Publications &amp; Manuscripts</a>
-      <a href="#skills">Skills</a>
-      <a href="#awards">Honors &amp; Awards</a>
-      <a href="#service">Service &amp; Teaching</a>
-      <a href="#talks">Invited Talks</a>
-    </nav>
   </aside>
 
   <div class="cv-body">
@@ -262,31 +262,6 @@
     </footer>
   </div>
 </main>
-<script>
-  // Keep the section index in sync with direct links and manual scrolling.
-  const sectionLinks = [...document.querySelectorAll('.cv-contents a')];
-  const sections = sectionLinks.map(link => document.querySelector(link.hash));
-  function markSection() {
-    const atEnd = window.scrollY + innerHeight >= document.documentElement.scrollHeight - 2;
-    let active = 0;
-    sections.forEach((section, index) => {
-      if (section.getBoundingClientRect().top <= 90) active = index;
-    });
-    if (atEnd) {
-      // Several short sections can share the same final scroll position.
-      const target = sections.findIndex(section => '#' + section.id === location.hash);
-      active = target >= 0 && sections[target].getBoundingClientRect().top >= 0
-        ? target : sections.length - 1;
-    }
-    sectionLinks.forEach((link, i) => {
-      if (i === active) link.setAttribute('aria-current', 'location');
-      else link.removeAttribute('aria-current');
-    });
-  }
-  window.addEventListener('scroll', markSection, {passive: true});
-  window.addEventListener('resize', markSection);
-  window.addEventListener('hashchange', markSection);
-  markSection();
-</script>
+<script src="academic-nav.js"></script>
 </body>
 </html>

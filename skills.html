@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="The tools I use to build and train AI agents, my current studies and my reading list.">
+  <link rel="canonical" href="https://ruishi-cmu.github.io/skills.html">
+  <title>Skills &amp; Learning | Rui Shi</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="stylesheet.css">
+  <link rel="stylesheet" href="site-nav.css">
+  <link rel="stylesheet" href="cv.css">
+</head>
+<body class="cv-page">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<a class="identity" href="index.html"><span class="english-name">Rui Shi</span> <span class="chinese-name" lang="zh-Hans">（石睿）</span></a>
+<nav aria-label="Main">
+<a href="index.html">Research</a>
+<a href="travel.html">Travel</a>
+<a href="skills.html" aria-current="page">Skills</a>
+<a href="job-seeking.html">Job Seeking</a>
+</nav>
+</header>
+<nav aria-label="Page sections" class="section-drip-nav">
+  <a href="#practice"><span>In Practice</span></a>
+  <a href="#toolkit"><span>Tools</span></a>
+  <a href="#learning"><span>Learning</span></a>
+  <a href="#next"><span>Reading List</span></a>
+</nav>
+<main id="main" class="cv-layout skill-page">
+  <header class="cv-intro">
+    <div class="cv-title"><h1>Skills &amp; Learning</h1></div>
+    <p class="summary">I train AI agents and study how they learn from feedback. I’m especially interested in what changes when a training run moves from a few GPUs to a cluster.</p>
+  </header>
+
+  <aside class="cv-rail" aria-label="Private learning workspace">
+    <section class="private-prep" aria-labelledby="prep-heading">
+      <div class="private-label">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3m-4 4v3"/></svg>
+        Private
+      </div>
+      <h2 id="prep-heading">Learning Studio</h2>
+      <p>My reading list, skill checklist and personal study notes.</p>
+      <a class="prep-login" href="https://rui-learning-studio.mengjiel98.chatgpt.site/" rel="noreferrer" target="_top">Continue with ChatGPT</a>
+    </section>
+  </aside>
+
+  <div class="cv-body">
+    <section id="practice">
+      <h2>Skills in Practice</h2>
+      <p><strong>Reinforcement learning for agents.</strong> I built multi-turn training systems for <a href="https://github.com/OpenBMB/ForgeTrain">ForgeTrain</a> and <a href="https://github.com/OpenBMB/MiniCPM">MiniCPM5</a>, working on reward design, curriculum learning and off-policy corrections.</p>
+      <p><strong>Training infrastructure.</strong> I ran coding-agent training on 192 H800 GPUs with Miles. My work included routing requests, replaying trajectories and updating model weights during training.</p>
+      <p><strong>Continual learning.</strong> In <a href="https://arxiv.org/abs/2610.26847">WeAct</a>, I worked on letting agents switch between planning, search and writing adapters within a single task.</p>
+    </section>
+    <section id="toolkit">
+      <h2>Technical Toolkit</h2>
+      <dl class="skills">
+        <dt>Languages &amp; tools</dt><dd>Python, C/C++, CUDA, Java, SQL (MySQL), Linux, Git</dd>
+        <dt>Data science &amp; ML</dt><dd>Scikit-learn, NumPy, Pandas, SciPy, Matplotlib</dd>
+        <dt>Distributed systems &amp; MLOps</dt><dd>Spark, Kafka, Flink, Ray, Docker, Kubernetes, CI/CD, A/B testing</dd>
+        <dt>Training &amp; inference</dt><dd>VeRL, Slime, Miles, PyTorch, FSDP, Megatron-LM, DeepSpeed, vLLM, SGLang</dd>
+        <dt>Agents &amp; orchestration</dt><dd>LangGraph, LangChain, PocketFlow, Model Context Protocol, multi-agent systems</dd>
+      </dl>
+    </section>
+    <section id="learning">
+      <h2>Currently Learning</h2>
+      <p><strong>Distributed LLM training.</strong> How do tensor, pipeline and expert parallelism change what each GPU stores and communicates? I’m tracing these decisions through Megatron Core.</p>
+      <p><strong>LLM inference optimization.</strong> I’m studying KV cache management, batching and request scheduling with <a href="https://datawhalechina.github.io/zero-to-sglang/ch/">Zero to SGLang</a>.</p>
+      <p><strong>AI infrastructure.</strong> I’m learning to diagnose performance bottlenecks by separating kernel execution time, communication and idle time.</p>
+    </section>
+    <section id="next">
+      <h2>Reading List</h2>
+      <p>These are the topics I plan to explore next, both within and outside AI.</p>
+      <ul class="study-resources">
+        <li><a href="https://github.com/datawhalechina/start-mllm">Multimodal Models</a> · Visual encoders and cross-modal alignment</li>
+        <li><a href="https://github.com/datawhalechina/dive-into-embodied-ai">Embodied AI</a> · Perception, action and simulation</li>
+        <li><a href="https://github.com/datawhalechina/agentic-rl-lab">Agentic RL</a> · Multi-turn reasoning and tool use</li>
+        <li><a href="https://datawhalechina.github.io/hello-mlsys/">ML/LLM Systems</a> · Memory, compute and communication costs</li>
+        <li><a href="https://github.com/datawhalechina/hugging-infra">ML/LLM Infrastructure</a> · PyTorch, Triton and CUDA</li>
+        <li><a href="https://www.jdbinvesting.com/service/video-list/news/daNew-MTOPIC">Investing &amp; Asset Allocation</a> · Financial statements, diversification and portfolio risk</li>
+      </ul>
+    </section>
+    <footer><a href="job-seeking.html">View my CV</a><a href="#main">Back to top</a></footer>
+  </div>
+</main>
+<script src="academic-nav.js"></script>
+</body>
+</html>

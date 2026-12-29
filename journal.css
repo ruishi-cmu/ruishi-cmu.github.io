@@ -298,8 +298,8 @@
 @media (min-width: 801px) and (max-width: 960px) {
   .space .site-header { display: grid; }
   .space .brand { font-size: 11px; }
-  .space .site-header nav { gap: 14px; }
-  .space nav a { font-size: 14px; }
+  .space .site-header nav { gap: 11px; }
+  .space nav a { font-size: 13px; }
 }
 @media (max-width: 800px) {
   .space { --header: 104px; --edge: 16px; }
