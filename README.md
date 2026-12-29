@@ -16,6 +16,14 @@ python3 -m http.server 4000 --bind 127.0.0.1
 
 Then open http://127.0.0.1:4000/.
 
+## Travel journal
+
+Open [Travel](http://127.0.0.1:4000/travel.html) or [China](http://127.0.0.1:4000/travel.html#cn). Research remains the home page. The shared navigation uses `site-nav.css`.
+
+Drag to rotate the globe or pan the country map. Use the zoom controls, mouse wheel or pinch to change the scale. The WebGL view falls back to an interactive canvas map. The country view loads individual Natural Earth administrative boundaries from `assets/travel/regions/`.
+
+Edit `assets/travel/trips.js` to change destinations and the upcoming flag. The country id is the zero-padded numeric ISO code. Coordinates are longitude first. Additional shapes in `include` belong to the same trip. The visited destinations and Pittsburgh base were supplied by Rui. Example itineraries and stock photos are illustrative. Each album uses three JPEGs in `assets/travel/photos/` named with its key and a 1-based index. See [credits](assets/travel/CREDITS.md).
+
 ## Editing
 
 - `index.html` contains the biography, 19 news events, 7 publications and manuscripts, education, research and internships, projects, and academic service.
