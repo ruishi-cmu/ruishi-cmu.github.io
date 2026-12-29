@@ -60,13 +60,13 @@
 .photo-controls { justify-content: center; gap: 18px; padding-top: 8px; font-size: 16px; }
 #viewer button { width: 44px; height: 44px; display: grid; place-items: center; }
 #close-photo { position: absolute; top: -44px; right: -10px; }
-.career { max-width: 680px; margin: 72px auto; padding: 0 24px; }
-.career h1 { margin-bottom: 30px; }
-.career p, .career a:not(.action) { font-size: 17px; line-height: 1.7; margin-bottom: 22px; }
-.career-links { flex-wrap: wrap; gap: 22px; margin-top: 36px; }
-.career .career-links a { margin: 0; }
-.career-links, .photo-controls { display: flex; align-items: center; }
-@media(max-width: 760px) { .career { margin-top: 36px; } }
+.photo-controls { display: flex; align-items: center; }
+.welcome { max-width: 640px; margin: clamp(60px, 13vh, 165px) auto; text-align: center; padding: 0 22px; }
+.journal .welcome .lock { width: 36px; height: 36px; stroke-width: 1.4; color: var(--teal); }
+.journal .welcome h1 { margin: 22px auto 14px; justify-content: center; }
+.welcome p { font-size: 17px; color: #44535a; }
+.welcome .access-note { font-size: 14px; color: #687479; margin-top: 18px; }
+.welcome .action { padding: 12px 25px; font-size: 16px; }
 
 /* Space view. The map can extend behind the floating trip panel when zoomed. */
 .space {
