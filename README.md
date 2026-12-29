@@ -24,6 +24,10 @@ Drag to rotate the globe or pan the country map. Use the zoom controls, mouse wh
 
 Edit `assets/travel/trips.js` to change destinations and the upcoming flag. The country id is the zero-padded numeric ISO code. Coordinates are longitude first. Additional shapes in `include` belong to the same trip. The visited destinations and Pittsburgh base were supplied by Rui. Example itineraries and stock photos are illustrative. Each album uses three JPEGs in `assets/travel/photos/` named with its key and a 1-based index. See [credits](assets/travel/CREDITS.md).
 
+## Job Seeking
+
+`job-seeking.html` contains the English HTML CV, adapted from the December 24, 2026 version of `files/CV_SHI_Rui.pdf`. The CV-specific styles are in `cv.css`. When replacing the PDF, update the HTML entries and the date in the footer separately. The right-hand Interview Prep panel links to the private Interview Atlas sign-in page. Keep notes, practice records and authentication credentials out of the public site.
+
 ## Editing
 
 - `index.html` contains the biography, 19 news events, 7 publications and manuscripts, education, research and internships, projects, and academic service.

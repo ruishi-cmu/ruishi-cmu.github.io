@@ -4,13 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
-  <title>Job Seeking | Rui Shi</title>
+  <meta name="description" content="Rui Shi is actively seeking U.S.-based AI research and engineering roles. Experience in reinforcement learning, coding agents and large-scale model training.">
+  <link rel="canonical" href="https://ruishi-cmu.github.io/job-seeking.html">
+  <title>Rui Shi | Curriculum Vitae and U.S. Job Search</title>
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="stylesheet.css">
   <link rel="stylesheet" href="site-nav.css">
-  <link rel="stylesheet" href="journal.css">
+  <link rel="stylesheet" href="cv.css">
 </head>
-<body class="journal">
+<body class="cv-page">
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header">
 <a class="identity" href="index.html"><span class="english-name">Rui Shi</span> <span class="chinese-name" lang="zh-Hans">（石睿）</span></a>
@@ -20,15 +22,271 @@
 <a href="job-seeking.html" aria-current="page">Job Seeking</a>
 </nav>
 </header>
-<main id="main" class="career welcome">
-  <svg class="lock" viewBox="0 0 24 24" aria-hidden="true">
-    <rect x="4.5" y="10" width="15" height="11" rx="2"/>
-    <path d="M7.5 10V7a4.5 4.5 0 0 1 9 0v3m-4.5 4v3"/>
-  </svg>
-  <h1>Job Seeking</h1>
-  <p>My interview notes and practice tracker are private.</p>
-  <a class="action" href="https://rui-interview-atlas-2027.mengjiel98.chatgpt.site/" target="_top" rel="noreferrer">Continue with ChatGPT</a>
-  <p class="access-note">Only the authorized ChatGPT account can open this workspace.</p>
+<main id="main" class="cv-layout">
+  <header class="cv-intro">
+    <div class="cv-title">
+      <h1>Curriculum Vitae</h1>
+      <a class="download" href="files/CV_SHI_Rui.pdf" download="CV_SHI_Rui.pdf">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>
+        <span>Download PDF</span>
+      </a>
+    </div>
+    <p class="availability">I’m actively seeking U.S.-based roles in AI research and engineering.</p>
+    <p class="summary">I build AI agents that keep learning as they work. My research spans autonomous pretraining, test-time training, looped transformers, and large-scale reinforcement learning for coding agents.</p>
+    <address>
+      <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg>Pittsburgh, PA</span>
+      <a href="mailto:ruishi@andrew.cmu.edu"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></svg>ruishi@andrew.cmu.edu</a>
+      <a href="https://github.com/JerrySiRi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 22v-4c-4.5 1.4-4.5-2.5-6-3m12 7v-3.8c0-1-.3-1.6-.9-2.2 3-.4 6.3-1.5 6.3-6.6a5.3 5.3 0 0 0-1.5-3.7 5 5 0 0 0-.2-3.7S17.5 1.6 15 3a13 13 0 0 0-6 0C6.5 1.6 5.3 2 5.3 2a5 5 0 0 0-.2 3.7 5.3 5.3 0 0 0-1.5 3.7c0 5.1 3.3 6.2 6.3 6.6-.6.5-.9 1.1-.9 2.2"/></svg>GitHub</a>
+      <a href="https://www.linkedin.com/in/rui-shi-jerry/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7.5 10.5V17m0-10v.1m4 3.4V17m0-3.5a2.7 2.7 0 0 1 5.4 0V17"/></svg>LinkedIn</a>
+      <a href="https://scholar.google.com/citations?user=KsNH0pgAAAAJ"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5L2 9Zm4 2v6q6 4 12 0v-6m4-2v7"/></svg>Google Scholar</a>
+    </address>
+  </header>
+
+  <aside class="cv-rail" aria-label="Interview preparation and CV navigation">
+    <section class="private-prep" aria-labelledby="prep-heading">
+      <div class="private-label">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3m-4 4v3"/></svg>
+        Private
+      </div>
+      <h2 id="prep-heading">Interview Prep</h2>
+      <p>My interview notes and coding practice tracker.</p>
+      <a class="prep-login" href="https://rui-interview-atlas-2027.mengjiel98.chatgpt.site/" rel="noreferrer" target="_top">Continue with ChatGPT</a>
+    </section>
+    <nav class="cv-contents" aria-label="CV sections">
+      <h2>On this page</h2>
+      <a href="#education">Education</a>
+      <a href="#work">Work Experience</a>
+      <a href="#research">Research Experience</a>
+      <a href="#publications">Publications &amp; Manuscripts</a>
+      <a href="#skills">Skills</a>
+      <a href="#awards">Honors &amp; Awards</a>
+      <a href="#service">Service &amp; Teaching</a>
+      <a href="#talks">Invited Talks</a>
+    </nav>
+  </aside>
+
+  <div class="cv-body">
+    <section id="education">
+      <h2>Education</h2>
+      <article class="school">
+        <img src="images/organizations/cmu-color.png" alt="" width="44" height="44">
+        <div>
+          <h3>Carnegie Mellon University</h3>
+          <p>M.S. in Information Technology Strategy</p>
+          <p class="detail-line">GPA 3.92/4.0</p>
+        </div>
+        <div class="dates">Sep 2026 – Dec 2027 (expected)<span>Pittsburgh, PA</span></div>
+      </article>
+      <article class="school">
+        <img src="images/organizations/nju.jpg" alt="" width="44" height="44">
+        <div>
+          <h3>Nanjing University</h3>
+          <p>B.Eng. in Artificial Intelligence</p>
+          <p class="detail-line">GPA 89.5/100 · Outstanding Student, Class of 2025</p>
+        </div>
+        <div class="dates">Sep 2021 – Jun 2025<span>Nanjing, China</span></div>
+      </article>
+      <article class="school">
+        <img src="images/organizations/hku.png" alt="" width="44" height="44">
+        <div>
+          <h3>The University of Hong Kong</h3>
+          <p>Semester exchange in Computer Engineering</p>
+          <p class="detail-line">GPA 3.95/4.3</p>
+        </div>
+        <div class="dates">Jan 2024 – Jun 2024<span>Hong Kong SAR</span></div>
+      </article>
+    </section>
+
+    <section id="work">
+      <h2>Work Experience</h2>
+      <article>
+        <header class="role">
+          <div><h3>ModelBest</h3><p>RL Infrastructure Research Intern</p></div>
+          <div class="dates">Jun 2026 – Aug 2026<span>Beijing, China</span></div>
+        </header>
+        <p class="detail-line">Intelligent Evolution Lab, Foundation Models Center</p>
+        <h4><a href="https://github.com/OpenBMB/ForgeTrain">ForgeTrain</a> · Autonomous LLM pretraining</h4>
+        <ul>
+          <li>Built the multi-turn reinforcement learning system for ForgeTrain. Combined GRPO with on-policy distillation on Qwen3-8B, reaching <strong>81% on KernelBench Level 2</strong> and improving performance on the convolution split by 12%.</li>
+        </ul>
+        <h4><a href="https://github.com/OpenBMB/MiniCPM">MiniCPM5</a> · Reinforcement learning for coding agents</h4>
+        <ul>
+          <li>Built a white-box training system on OpenHands for multi-turn software engineering tasks across programming languages. Raised MiniCPM5 16B-A3B’s SWE-bench Verified score <strong>from 36.6% to 48.2%</strong> using GSPO, a GDPO vector reward, a pass@8 curriculum, and off-policy corrections including IcePop, MoE routing replay, and token-sum loss.</li>
+          <li>Built a black-box RL system on Miles to train unmodified Terminus-2 and Claude Code agents through a token-exact TITO proxy. Ran MiniCPM5 39B-A5B for <strong>26 hours on 192 H800 GPUs</strong> to step 300. Load-aware routing, tiered admission control, write-ahead log replay, and rolling weight updates supported a 3.8% gain on TerminalBench 2.1.</li>
+        </ul>
+      </article>
+      <article>
+        <header class="role">
+          <div><h3>Hong Kong Institute of AI for Science</h3><p>Research Assistant</p></div>
+          <div class="dates">Dec 2025 – May 2026<span>Kowloon, Hong Kong SAR</span></div>
+        </header>
+        <p class="detail-line">Supervisors · Prof. Ning Miao and Prof. Shuyan Zhou</p>
+        <h4><a href="https://arxiv.org/abs/2610.26847">WeAct</a> · Dynamic weight switching as agent actions</h4>
+        <ul>
+          <li>Designed WeAct to reduce interference between skills in long-running tasks. Agents switch between planning, search, and writing LoRA adapters in a shared context. Each adapter can be updated independently of the backbone and the other adapters.</li>
+          <li>Trained Qwen3-32B agents to reach <strong>45.47% mean accuracy</strong> across eight deep-research benchmarks, a 6.2% relative improvement over full supervised fine-tuning. Tested continual adaptation by adding a coding adapter and refining the writing adapter.</li>
+        </ul>
+      </article>
+      <article>
+        <header class="role">
+          <div><h3>XM Capital Management</h3><p>Quantitative Research Intern</p></div>
+          <div class="dates">Sep 2025 – Jan 2026<span>Shenzhen, China</span></div>
+        </header>
+        <ul>
+          <li>Built a distributed RL engine for alpha discovery using Implicit Quantile Networks to stabilize the decision process. Generated low-correlation formulaic alphas with strong information coefficients on the HS300 and CSI 500 indices.</li>
+          <li>Built a trading agent with LangChain and PocketFlow that derived executable strategies from news and factor libraries. Automated hypothesis generation, retrieval-based deduplication, code generation, and backtesting.</li>
+        </ul>
+      </article>
+      <article>
+        <header class="role">
+          <div><h3>Kuaishou Technology</h3><p>LLM Algorithm Research Intern</p></div>
+          <div class="dates">Apr 2025 – Sep 2025<span>Beijing, China</span></div>
+        </header>
+        <p class="detail-line">Klear Team, Foundation Models Center</p>
+        <h4><a href="https://arxiv.org/abs/2507.08649">Leanabell-Prover-V2</a> · Formal theorem proving</h4>
+        <ul>
+          <li>Built an iterative RL pipeline with verifier feedback using VeRL, SandFusion, and DAPO/GRPO. Feedback masking and reward shaping increased verifier use and prevented entropy collapse.</li>
+          <li>Deployed an evaluation pipeline with vLLM and Lean. The prover outperformed leading 7B models by 2.0–5.3% on nearly all formal mathematics benchmarks, including MiniF2F gains of 3.2% over Kimina and 2.0% over DeepSeek.</li>
+        </ul>
+      </article>
+      <article>
+        <header class="role">
+          <div><h3>Yale University</h3><p>Research Assistant</p></div>
+          <div class="dates">Jul 2024 – Dec 2024<span>New Haven, CT</span></div>
+        </header>
+        <p class="detail-line">Clinical NLP Lab · Supervisor Prof. Hua Xu</p>
+        <h4><a href="files/MedLLaMA_8B.pdf">Lite-Me-LLaMA</a> · Biomedical domain adaptation</h4>
+        <ul>
+          <li>Built a DeepSpeed pipeline for continual pretraining of LLaMA3-8B on a <strong>72.5-billion-token</strong> biomedical corpus. Prepared 602,000 instruction examples balanced across specialties.</li>
+          <li>Built the vLLM inference and evaluation tools used to compare checkpoints and select the final model.</li>
+        </ul>
+        <h4>Clinical trial eligibility criteria</h4>
+        <ul>
+          <li>Converted eligibility criteria into executable patient queries using LangChain and OMOP, with Elasticsearch hybrid retrieval and GPT-4o synonym expansion. The system achieved <strong>0.85 F1</strong>.</li>
+          <li>Built a retrieval system for trial documents using section-aware chunking, hierarchical summarization with LLaMA-3.3-70B, and reranking with LangChain and Milvus. It achieved <strong>0.82 AUC</strong> on annotated documents.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="research">
+      <h2>Research Experience</h2>
+      <article>
+        <header class="role">
+          <div><h3>Shanghai AI Lab &amp; Nanjing University</h3><p>Research Intern</p></div>
+          <div class="dates">Feb 2025 – May 2025<span>Shanghai, China</span></div>
+        </header>
+        <p class="detail-line">Veri-code Team · Prof. Jie Fu &nbsp; / &nbsp; LAMDA Group · Prof. Cunjing Ge</p>
+        <h4>Hierarchical diffusion language models for safe, structured generation</h4>
+        <ul>
+          <li>Built a hierarchical masked-diffusion framework with reinforcement learning from verifiable rewards. Modeled each refinement step as a transition in a multi-step Markov decision process with Dirac transitions to enforce safety constraints throughout generation.</li>
+          <li>Developed GRPO-diffu to estimate log probabilities across refinement rounds and stabilize the KL term. On Dream and LLaDA, the method improved accuracy by 8% with <strong>about 48% less compute</strong> than autoregressive baselines in 16 steps.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="publications">
+      <h2>Publications &amp; Manuscripts</h2>
+      <ol class="papers">
+        <li>
+          <h3><a href="https://arxiv.org/abs/2610.26847">WeAct: Dynamic Weight Switching as Agent Actions</a></h3>
+          <p><strong>Rui Shi*</strong>, Xunjian Yin*, Jiacheng Sang*, Zichuan Liu, Shuyan Zhou</p>
+          <p class="detail-line">Committed to NAACL/ACL 2027 · Meta-review score 4, top 2%</p>
+        </li>
+        <li>
+          <h3><a href="https://arxiv.org/abs/2607.07673">MedPMC: A Systematic Framework for Scaling High-Fidelity Medical Multimodal Data for Foundation Models</a></h3>
+          <p>Hyunjae Kim, Dain Kim, …, <strong>Rui Shi</strong>, …, Jaewoo Kang, Qingyu Chen</p>
+          <p class="detail-line">Nature Biomedical Engineering · Under review, rebuttal stage · 2026</p>
+        </li>
+        <li>
+          <h3><a href="https://arxiv.org/abs/2507.08649">Leanabell-Prover-V2: Verifier-integrated Reasoning for Formal Theorem Proving via Reinforcement Learning</a></h3>
+          <p>Xingguang Ji, Yahui Liu, Qi Wang, <strong>Rui Shi</strong>, …, Kun Gai</p>
+          <p class="detail-line">Technical report · 2025</p>
+        </li>
+        <li>
+          <h3><a href="files/Impact_of_Context.pdf">Impact of Context on Large Language Models for Clinical Named Entity Recognition</a></h3>
+          <p>Weipeng Zhou, <strong>Rui Shi</strong>, Gui Yang, Anran Li, Hua Xu, Timothy A. Miller</p>
+          <p class="detail-line">AMIA Annual Symposium · 2025</p>
+        </li>
+        <li>
+          <h3><a href="files/NOBL.pdf">How Researchers Claim Novelty in Biomedical Science: A Taxonomy for Understanding Innovation</a></h3>
+          <p>Xueqing Peng, Huan He, <strong>Rui Shi</strong>, …, Qiaozhu Mei, Hua Xu</p>
+          <p class="detail-line">AMIA Annual Symposium · 2025 · <a href="https://hehuan2112.github.io/file/amia25/novtax-paper.pdf">Poster</a></p>
+        </li>
+        <li>
+          <h3><a href="https://www.annualreviews.org/content/journals/10.1146/annurev-biodatasci-102224-074736">The Development Landscape of Large Language Models for Biomedical Applications</a></h3>
+          <p>Zhiyuan Cao, Vipina K. Keloth, Qianqian Xie, Lingfei Qian, Yuntian Liu, Yan Wang, <strong>Rui Shi</strong>, …, Qingyu Chen, Hua Xu</p>
+          <p class="detail-line">Annual Review of Biomedical Data Science · Volume 8 · 2025</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <dt>Languages &amp; tools</dt><dd>Python, C/C++, CUDA, Java, SQL (MySQL), Linux, Git</dd>
+        <dt>Data science &amp; ML</dt><dd>Scikit-learn, NumPy, Pandas, SciPy, Matplotlib</dd>
+        <dt>Distributed systems &amp; MLOps</dt><dd>Spark, Kafka, Flink, Ray, Docker, Kubernetes, CI/CD, A/B testing</dd>
+        <dt>Training &amp; inference</dt><dd>VeRL, Slime, Miles, PyTorch, FSDP, Megatron-LM, DeepSpeed, vLLM, SGLang</dd>
+        <dt>Agents &amp; orchestration</dt><dd>LangGraph, LangChain, PocketFlow, Model Context Protocol, multi-agent systems</dd>
+      </dl>
+    </section>
+
+    <section id="awards">
+      <h2>Honors &amp; Awards</h2>
+      <ul class="awards">
+        <li><span>CMIST Emerging Leaders Scholarship</span><span>CMU · 2026</span></li>
+        <li><span>Outstanding Graduate, Class of 2025 · Top 5%</span><span>NJU · 2025</span></li>
+        <li><span>Li and Fung Scholarships · Top 5%</span><span>HKU · 2024</span></li>
+        <li><span>Gang Zheng Overseas Study Scholarship · Top 5%</span><span>NJU · 2024</span></li>
+        <li><span>Second Prize, 19th Citi Cup Financial Innovation Application Competition · 6th nationwide</span><span>China · 2024</span></li>
+        <li><span>Third Prize, China Undergraduate Mathematical Contest in Modeling · National competition</span><span>China · 2023</span></li>
+        <li><span>People’s Scholarship, Second Prize · Top 10%</span><span>NJU · 2023</span></li>
+      </ul>
+    </section>
+
+    <section id="service">
+      <h2>Service &amp; Teaching</h2>
+      <p><strong>Reviewer</strong> · ACL Rolling Review, October 2026 cycle</p>
+      <p><strong>Teaching Assistant</strong> · Natural Language Processing, City University of Hong Kong, Spring 2025</p>
+    </section>
+
+    <section id="talks">
+      <h2>Invited Talks</h2>
+      <p><a href="files/Modern-Agent-Self-Evolving.pdf"><strong>Modern Agent: Training &amp; Self-Evolving</strong> (slides)</a></p>
+      <p>City University of Hong Kong · March 17, 2026</p>
+    </section>
+
+    <footer>
+      <span>CV updated <time datetime="2026-12-24">December 24, 2026</time></span>
+      <a href="#main">Back to top</a>
+    </footer>
+  </div>
 </main>
+<script>
+  // Keep the section index in sync with direct links and manual scrolling.
+  const sectionLinks = [...document.querySelectorAll('.cv-contents a')];
+  const sections = sectionLinks.map(link => document.querySelector(link.hash));
+  function markSection() {
+    const atEnd = window.scrollY + innerHeight >= document.documentElement.scrollHeight - 2;
+    let active = 0;
+    sections.forEach((section, index) => {
+      if (section.getBoundingClientRect().top <= 90) active = index;
+    });
+    if (atEnd) {
+      // Several short sections can share the same final scroll position.
+      const target = sections.findIndex(section => '#' + section.id === location.hash);
+      active = target >= 0 && sections[target].getBoundingClientRect().top >= 0
+        ? target : sections.length - 1;
+    }
+    sectionLinks.forEach((link, i) => {
+      if (i === active) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll', markSection, {passive: true});
+  window.addEventListener('resize', markSection);
+  window.addEventListener('hashchange', markSection);
+  markSection();
+</script>
 </body>
 </html>
